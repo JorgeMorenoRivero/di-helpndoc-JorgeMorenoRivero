@@ -20,6 +20,8 @@ La tabla "Socios registrados" está en la parte derecha de la ventana principal.
 
 &#50;. Elige una opción del menú:
 
+![Image](<lib/menu-contextual.png>)
+
 \- Editar ficha (Ctrl+E): carga los datos del socio en el formulario para modificarlos.
 
 \- Duplicar: crea un socio nuevo con los mismos datos, útil para familiares.

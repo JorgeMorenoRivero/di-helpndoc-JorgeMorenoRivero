@@ -2,6 +2,8 @@
 
 El formulario "Alta de socio" está en la parte izquierda de la ventana principal. Los campos marcados con \* son obligatorios.
 
+![Image](<lib/alta-socio.png>)
+
 &nbsp;
 
 **Pasos para dar de alta un socio**

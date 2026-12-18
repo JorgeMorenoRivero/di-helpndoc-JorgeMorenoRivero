@@ -14,13 +14,13 @@ Sí. En el formulario puedes marcar todas las clases que quiera.
 
 **¿Necesito instalar Java para usar la aplicación?**
 
-No. El instalador ya trae su propio Java dentro.
+No. [El instalador ya trae su propio Java dentro](<Instalacion.md>).
 
 &nbsp;
 
 **¿Cómo corrijo un dato de un socio que ya está guardado?**
 
-Haz clic derecho sobre el socio en la tabla, elige Editar ficha, cambia el dato y pulsa Guardar socio.
+Haz clic derecho sobre el socio en la tabla, elige [Editar ficha](<GestionSocios.md>), cambia el dato y pulsa Guardar socio.
 
 &nbsp;
 

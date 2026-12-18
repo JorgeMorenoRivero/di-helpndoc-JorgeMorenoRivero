@@ -12,6 +12,8 @@
 
 Al abrir la aplicación verás la ventana principal, dividida en dos partes:
 
+![Image](<lib/principal.png>)
+
 \- A la izquierda, el formulario "Alta de socio" para registrar socios nuevos.
 
 \- A la derecha, la tabla "Socios registrados" con todos los socios y un buscador.
